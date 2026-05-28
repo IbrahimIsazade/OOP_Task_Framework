@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="FileFramework/FileFramework.csproj" Id="140e8fd4-6855-4193-9f0f-3297946b0fd9" />
+  <Project Path="NuGet/NuGet.csproj" Id="a84dfd5f-d23d-4c96-ad7b-2cf09b5efdfa" />
   <Project Path="OOP_Console_Cs/OOP_Console_Cs.csproj" />
 </Solution>

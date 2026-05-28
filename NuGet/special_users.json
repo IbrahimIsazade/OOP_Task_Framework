@@ -1,0 +1,23 @@
+[
+  {
+    "$type": "NuGet.Admin, NuGet",
+    "Name": "Alice Smith",
+    "Age": 35,
+    "City": "Seattle",
+    "AdminLevel": "SuperUser"
+  },
+  {
+    "$type": "NuGet.RegularUser, NuGet",
+    "Name": "John Doe",
+    "Age": 30,
+    "City": "New York",
+    "SubscriptionPlan": "Premium"
+  },
+  {
+    "$type": "NuGet.RegularUser, NuGet",
+    "Name": "Bob Jones",
+    "Age": 22,
+    "City": "Chicago",
+    "SubscriptionPlan": "Basic"
+  }
+]
